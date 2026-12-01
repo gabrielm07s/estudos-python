@@ -1,6 +1,6 @@
 # 04 Controle de Fluxo
 
-**Status:** exercícios concluídos em 25/11/2026 (condicionais, repetição e 2 mini-projetos). Faltam a lista F/M/D/X sem consulta e o fechamento do Bloco A.
+**Status:** concluído em 25/11/2026 (condicionais, repetição e 2 mini-projetos). Fecha o Bloco A.
 **Bloco:** A · **Anterior:** [03 Variáveis e Tipos de Dados](03_variaveis_tipos_de_dados.md) · **Próximo:** 05 Coleções
 
 ## Objetivos
