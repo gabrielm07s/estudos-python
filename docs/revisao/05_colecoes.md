@@ -1,7 +1,7 @@
 # 05 e 06 · Coleções e Comprehensions
 
 **Status:** concluído em 01/12/2026 (listas, tuplas, conjuntos, dicionários, collections e comprehensions).
-**Bloco:** B · **Anterior:** [04 Controle de Fluxo](04_controle_de_fluxo.md) · **Próximo:** 07 Funções, Lambdas e Tratamento de Erros
+**Bloco:** B · **Anterior:** [04 Controle de Fluxo](04_controle_de_fluxo.md) · **Próximo:** [07 Funções, Lambdas e Funções Integradas](07_funcoes.md)
 
 Guia de tudo o que já deve estar dominado antes de seguir para funções, lambdas e exceções. Não é teoria nova: é o fechamento do que foi estudado e testado em `revisao/07_listas` a `revisao/13_collections`.
 

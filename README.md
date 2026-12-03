@@ -26,7 +26,7 @@ quando existe conteúdo, então a sequência pode ter "buracos" (por exemplo, n�
 | 04 Controle de Fluxo | A | `04_controle_de_fluxo` (condicionais 18, repetição 21) | [concluída](docs/revisao/04_controle_de_fluxo.md) |
 | 05 Coleções | B | `05_colecoes` (listas 22, tuplas 25, dicionários 25, conjuntos 30) | [concluída](docs/revisao/05_colecoes.md) |
 | 06 Comprehensions | B | `12_comprehensions` | [concluída](docs/revisao/05_colecoes.md) |
-| 07 Funções | B | `07_funcoes` (19) | pendente |
+| 07 Funções, Lambdas e Integradas | B | `07_funcoes` (19) | [em andamento](docs/revisao/07_funcoes.md) |
 | 08 Exceções | B | a criar | pendente |
 
 ## Convenções
